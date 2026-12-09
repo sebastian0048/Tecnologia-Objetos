@@ -1,8 +1,12 @@
 import java.util.List;
 
-// Vista: solo muestra informacion
+// Muestra las tareas y mensajes del sistema en consola.
 public class TaskView {
     public void printTasks(List<Task> tasks) {
+        if (tasks.isEmpty()) {
+            System.out.println("No hay tareas registradas.");
+            return;
+        }
         System.out.println("Lista de tareas:");
         for (int i = 0; i < tasks.size(); i++) {
             Task task = tasks.get(i);
